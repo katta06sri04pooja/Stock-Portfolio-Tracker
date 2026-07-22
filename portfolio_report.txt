@@ -1,0 +1,12 @@
+STOCK PORTFOLIO REPORT
+========================================
+
+XYZ is not available.
+
+Stock Symbol : AAPL
+Price        : $180
+Quantity     : 3
+Investment   : $540
+
+========================================
+Total Investment Value : $540
